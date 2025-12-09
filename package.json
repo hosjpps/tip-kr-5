@@ -1,0 +1,22 @@
+{
+  "name": "click-counter",
+  "version": "1.0.0",
+  "description": "Express.js приложение: Счётчик кликов",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node src/server.js"
+  },
+  "keywords": [
+    "express",
+    "api",
+    "counter",
+    "clicks"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
